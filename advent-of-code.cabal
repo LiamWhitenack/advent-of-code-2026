@@ -1,0 +1,31 @@
+cabal-version: 3.0
+name: advent-of-code
+version: 0.1.0.0
+
+
+executable day01
+    main-is: Main.hs
+    hs-source-dirs: x01DustyShed
+    build-depends:
+        base,
+        containers,
+        vector
+    default-language: GHC2021
+
+executable day02
+    main-is: Main.hs
+    hs-source-dirs: x02FulminatingFarmland
+    build-depends:
+        base,
+        containers,
+        vector
+    default-language: GHC2021
+
+executable day03
+    main-is: Main.hs
+    hs-source-dirs: x03FoggyForest/
+    build-depends:
+        base,
+        containers,
+        vector
+    default-language: GHC2021

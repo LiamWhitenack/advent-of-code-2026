@@ -1,5 +1,4 @@
 import Data.List (maximumBy, sortBy)
-import Data.Map.Strict qualified as Map
 import Data.Ord (comparing)
 
 getPositionOfColor :: Char -> Int
